@@ -1,0 +1,10 @@
+PLATFORMA DE E-LEARNING
+
+Lista cursurilor:
+1. HTML si CSS
+2. JavaScript
+3. PHP
+4. SQL
+
+Scopul platformei:
+Invatarea online si dezvoltarea competentelor digitale.
