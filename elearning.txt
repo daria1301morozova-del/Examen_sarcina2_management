@@ -1,0 +1,7 @@
+Proiect: Platforma de e-learning
+
+Functionalitati:
+- Inregistrarea utilizatorilor
+- Autentificarea utilizatorilor
+- Accesarea cursurilor online
+- Urmarirea progresului
